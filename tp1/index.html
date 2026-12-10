@@ -1,49 +1,73 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exo 21</title>
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Compte bancaire</title>
 </head>
-
 <body>
+    <table>
+        <caption style="text-align: center;">Mon compte bancaire</caption>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Libellé</th>
+                <th>Crédit</th>
+                <th>Débit</th>
+            </tr>
+        </thead>
 
-    <h1>LES SELECTEURS CSS</h1>
+        <tbody>
+            <tr>
+                <td>01/05/2020</td>
+                <td>paye</td>
+                <td style="color: green;">1400</td>
+                <td>0</td>
+            </tr>
 
-    <p>A l'aide des selecteurs CSS, faire en sorte de mettre en "couleur" les différents éléments.</p>
-    <p>Il faut également utiliser "google font" pour mettre la police de ce document en : <b>Coming Soon</b>.</p>
+            <tr>
+                <td>01/05/2020</td>
+                <td>course de la semaine</td>
+                <td>0</td>
+                <td style="color: red;">152,30</td>
+            </tr>
 
-    <ol>
-        <li>Bleu
-            <ul>
-                <li>Rouge</li>
-                <li>Rouge</li>
-                <li>Vert</li>
-            </ul>
-        </li>
-        <li>Chapitre 2
-            <ul>
-                <li>Noir</li>
-                <li>Noir</li>
-                <li>Noir</li>
-            </ul>
-        </li>
-        <li>Chapitre 3
-            <ul>
-                <li>Noir</li>
-                <li>Noir</li>
-                <li>Noir</li>
-            </ul>
-        </li>
-        <li>Gris</li>
-    </ol>
+            <tr>
+                <td>04/05/2020</td>
+                <td>Restaurant</td>
+                <td >0</td>
+                <td style="color: red;">32,40</td>
+            </tr>
 
-    <p>Je suis un texte pour <span>permettre de mettre en couleur <span>rose</span> un élément de celui-ci.</span>
-    </p>
+            <tr>
+                <td>05/05/2020</td>
+                <td>Loyer</td>
+                <td >0</td>
+                <td style="color: red;">700</td>
+            </tr>
 
+            <tr>
+                <td>05/05/2020</td>
+                <td>Internet</td>
+                <td >0</td>
+                <td style="color: red;">39,90</td>
+            </tr>
+
+            <tr>
+                <td>11/05/2020</td>
+                <td>Vente</td>
+                <td style="color: green;" >100</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>Solde</th>
+                <th>547,40</th>
+            </tr>
+        </tfoot>
+    </table>
+    
 </body>
-
 </html>
